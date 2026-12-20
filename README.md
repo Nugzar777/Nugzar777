@@ -1,6 +1,6 @@
 # Nugzar Beisenov
 
-**Python Backend & Applied AI Engineer** · Almaty, Kazakhstan (UTC+5) · [LinkedIn](https://www.linkedin.com/in/nugzar-beisenov-24581a2ba/)
+**Python Backend & Applied AI Engineer** · Almaty, Kazakhstan (UTC+5) · [LinkedIn](https://www.linkedin.com/in/nugzar-beisenov-24581a2ba/) · [nugzar.beisenov@gmail.com](mailto:nugzar.beisenov@gmail.com)
 
 I build Python services that coordinate work across systems, from scheduling factory crews to helping engineers trace an answer back to its source.
 
